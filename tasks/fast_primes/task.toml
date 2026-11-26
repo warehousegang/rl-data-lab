@@ -1,0 +1,12 @@
+id = "fast_primes"
+title = "Make count_primes() fast"
+difficulty = "medium"
+tags = ["performance", "pass-to-pass", "externally-timed"]
+allowed_edit = ["primes/*"]
+protected = ["tests/*"]
+timeout_s = 120
+
+[perf]
+script = "bench.py"
+max_seconds = 1.5
+expected_output = "78498"

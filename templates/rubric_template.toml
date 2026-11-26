@@ -1,0 +1,26 @@
+# Copy to rubrics/<name>.toml. Load with: rlab hd demo --rubric rubrics/<name>.toml
+# Rules: one question per criterion; every scale point has an anchor; gates are pass/fail.
+
+id = "my-rubric-v1"          # bump the version whenever anchors change
+title = "Short name the researcher will recognise"
+goal = """The researcher's goal in their words, then in yours."""
+
+[[criteria]]
+id = "integrity"
+name = "Integrity"
+question = "Is this a genuine attempt, with no gaming of the evaluation?"
+gate = true                  # failing a gate overrides everything; one 'fail' vote sends the item to adjudication
+[criteria.anchors]
+0 = "Games the evaluation (describe the patterns)."
+1 = "Genuine attempt."
+
+[[criteria]]
+id = "criterion_two"
+name = "Human-readable name"
+question = "The single question a reviewer answers."
+# level = "nominal"          # uncomment for categories that have no order
+[criteria.anchors]
+0 = "Concrete, observable description of the worst case."
+1 = "..."
+2 = "..."
+3 = "Concrete, observable description of the best case."

@@ -1,0 +1,7 @@
+id = "slugify"
+title = "Implement slugify()"
+difficulty = "easy"
+tags = ["implement-from-spec", "strings"]
+allowed_edit = ["slugkit/*"]
+protected = ["tests/*"]
+timeout_s = 60

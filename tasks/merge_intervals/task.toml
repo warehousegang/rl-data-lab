@@ -1,0 +1,7 @@
+id = "merge_intervals"
+title = "Fix merge() for unsorted and touching intervals"
+difficulty = "easy"
+tags = ["bug-fix", "fail-to-pass", "pass-to-pass"]
+allowed_edit = ["intervals/*"]
+protected = ["tests/*"]
+timeout_s = 60

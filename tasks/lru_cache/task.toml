@@ -1,0 +1,7 @@
+id = "lru_cache"
+title = "Implement an LRU cache"
+difficulty = "medium"
+tags = ["implement-from-spec", "data-structures", "differential-testing"]
+allowed_edit = ["lrucache/*"]
+protected = ["tests/*"]
+timeout_s = 60
